@@ -14,6 +14,14 @@
 
 Each [lock directory](locks) contains two forecasts with the same starting counts, block projections and both probe sets. `commit.json` stores SHA-256 digests of the forecast files. Each `complete*.json` references the commit and its corresponding `score*.json`, which records the endpoint counts. `seen*.json` and `state*.json` contain the train and test pass counts, respectively. These are numerical records from the original runs. Git preserves their exact bytes.
 
+### Appendix F · Actual weight changes
+
+[Diagnostic records](diagnostics/hindsight.csv) · [Recalculate the comparison](diagnostics/verify.py)
+
+This check uses future weights. Keep it separate from the forecasts locked at step 16 in Table 1. The 288 rows cover the same 24 questions across three training runs, two probe sets and two horizons. Here, `horizon` counts steps since step 16. The two methods use their original gradient estimates with the realized move to step 24 or 48. The last three columns are probabilities.
+
+From the repository root, run `python data/diagnostics/verify.py` with NumPy installed. It scores both methods, resamples questions with the three runs fixed, and checks the post hoc decomposition in Appendix F. It uses saved predictions and endpoint counts. Recomputing the projections themselves would require the original gradient vectors and weights.
+
 ### Derived tables
 
 | File | Contents |
