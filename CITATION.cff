@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the project if you use its code or numerical records."
+title: "Do Later Gradients Improve Forecasts of Per-Question Progress under GRPO?"
+type: software
+authors:
+  - family-names: Meng
+    given-names: Zihua
+repository-code: "https://github.com/ZihuaMeng/CIS-6200-Final-Project"
+date-released: 2026-12-14
+keywords:
+  - GRPO
+  - policy gradients
+  - forecasting
+  - GSM8K

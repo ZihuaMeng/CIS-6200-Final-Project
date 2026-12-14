@@ -1,0 +1,376 @@
+{
+  "train": [
+    4012,
+    3300,
+    3918,
+    5207,
+    5729,
+    3096,
+    819,
+    6501,
+    2344,
+    1189,
+    1226,
+    106,
+    7459,
+    1457,
+    3181,
+    4669,
+    4246,
+    7174,
+    2201,
+    6518,
+    4564,
+    336,
+    2750,
+    267,
+    3344,
+    867,
+    3121,
+    6539,
+    2717,
+    5185,
+    1455,
+    6065
+  ],
+  "test": [
+    562,
+    320,
+    476,
+    1021,
+    597,
+    337,
+    153,
+    824,
+    524,
+    663,
+    836,
+    647,
+    1104,
+    334,
+    642,
+    78,
+    1158,
+    50,
+    871,
+    835,
+    1112,
+    990,
+    388,
+    213
+  ],
+  "units": {
+    "gsm8k_test_1021": {
+      "canonical": "points",
+      "money": false,
+      "pattern": "points?"
+    },
+    "gsm8k_test_1104": {
+      "canonical": "years",
+      "money": false,
+      "pattern": "years?(?: old)?"
+    },
+    "gsm8k_test_1112": {
+      "canonical": "kilograms",
+      "money": false,
+      "pattern": "(?:kg|kilograms?)(?: of apples)?"
+    },
+    "gsm8k_test_1158": {
+      "canonical": "bottles",
+      "money": false,
+      "pattern": "(?:more )?bottles?(?: of (?:carrot )?juices?)?"
+    },
+    "gsm8k_test_153": {
+      "canonical": "french fries",
+      "money": false,
+      "pattern": "(?:french )?(?:fries|fry)"
+    },
+    "gsm8k_test_213": {
+      "canonical": "customers",
+      "money": false,
+      "pattern": "customers?"
+    },
+    "gsm8k_test_320": {
+      "canonical": "women",
+      "money": false,
+      "pattern": "wom(?:an|en)"
+    },
+    "gsm8k_test_334": {
+      "canonical": "guns",
+      "money": false,
+      "pattern": "(?:paintball )?guns?(?: each)?"
+    },
+    "gsm8k_test_337": {
+      "canonical": "hot dogs",
+      "money": false,
+      "pattern": "(?:more )?hot dogs?"
+    },
+    "gsm8k_test_388": {
+      "canonical": "messages",
+      "money": false,
+      "pattern": "messages?"
+    },
+    "gsm8k_test_476": {
+      "canonical": "books",
+      "money": false,
+      "pattern": "books?(?: (?:each|per child))?"
+    },
+    "gsm8k_test_50": {
+      "canonical": "dollars per week",
+      "money": true,
+      "pattern": "dollars?(?: (?:a|per) week)?"
+    },
+    "gsm8k_test_524": {
+      "canonical": "rows",
+      "money": false,
+      "pattern": "rows?(?: of flowers)?"
+    },
+    "gsm8k_test_562": {
+      "canonical": "degrees",
+      "money": false,
+      "pattern": "degrees?"
+    },
+    "gsm8k_test_597": {
+      "canonical": "degrees",
+      "money": false,
+      "pattern": "degrees?"
+    },
+    "gsm8k_test_642": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_test_647": {
+      "canonical": "hours",
+      "money": false,
+      "pattern": "(?:hours?|hrs?)"
+    },
+    "gsm8k_test_663": {
+      "canonical": "newspapers",
+      "money": false,
+      "pattern": "newspapers?"
+    },
+    "gsm8k_test_78": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_test_824": {
+      "canonical": "tins",
+      "money": false,
+      "pattern": "(?:more )?tins?(?: of cat food)?"
+    },
+    "gsm8k_test_835": {
+      "canonical": "hours",
+      "money": false,
+      "pattern": "(?:hours?|hrs?)"
+    },
+    "gsm8k_test_836": {
+      "canonical": "clay dishes",
+      "money": false,
+      "pattern": "(?:clay )?dish(?:es)?"
+    },
+    "gsm8k_test_871": {
+      "canonical": "pieces",
+      "money": false,
+      "pattern": "(?:pizza )?pieces?(?: of pizza)?"
+    },
+    "gsm8k_test_990": {
+      "canonical": "degrees",
+      "money": false,
+      "pattern": "degrees?(?: lower)?"
+    },
+    "gsm8k_train_106": {
+      "canonical": "uncommon cards",
+      "money": false,
+      "pattern": "(?:uncommon )?cards?"
+    },
+    "gsm8k_train_1189": {
+      "canonical": "three-point baskets per game",
+      "money": false,
+      "pattern": "(?:three.point baskets?|3.point baskets?|baskets?)(?: (?:per|a) game)?"
+    },
+    "gsm8k_train_1226": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_1455": {
+      "canonical": "percent",
+      "money": false,
+      "pattern": "(?:percent|%)"
+    },
+    "gsm8k_train_1457": {
+      "canonical": "sacks",
+      "money": false,
+      "pattern": "sacks?(?: of rice)?"
+    },
+    "gsm8k_train_2201": {
+      "canonical": "roses",
+      "money": false,
+      "pattern": "roses?"
+    },
+    "gsm8k_train_2344": {
+      "canonical": "dollars per month",
+      "money": true,
+      "pattern": "dollars?(?: (?:per|a) month)?"
+    },
+    "gsm8k_train_267": {
+      "canonical": "pizzas",
+      "money": false,
+      "pattern": "pizzas?"
+    },
+    "gsm8k_train_2717": {
+      "canonical": "voters",
+      "money": false,
+      "pattern": "voters?"
+    },
+    "gsm8k_train_2750": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_3096": {
+      "canonical": "degrees",
+      "money": false,
+      "pattern": "degrees?"
+    },
+    "gsm8k_train_3121": {
+      "canonical": "slices",
+      "money": false,
+      "pattern": "slices?(?: of pizza)?"
+    },
+    "gsm8k_train_3181": {
+      "canonical": "seconds",
+      "money": false,
+      "pattern": "(?:seconds?|secs?)"
+    },
+    "gsm8k_train_3300": {
+      "canonical": "riddles",
+      "money": false,
+      "pattern": "riddles?"
+    },
+    "gsm8k_train_3344": {
+      "canonical": "quarters",
+      "money": false,
+      "pattern": "quarters?"
+    },
+    "gsm8k_train_336": {
+      "canonical": "slices",
+      "money": false,
+      "pattern": "slices?(?: of cake)?"
+    },
+    "gsm8k_train_3918": {
+      "canonical": "pages",
+      "money": false,
+      "pattern": "pages?"
+    },
+    "gsm8k_train_4012": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_4246": {
+      "canonical": "tomatoes",
+      "money": false,
+      "pattern": "tomato(?:es)?"
+    },
+    "gsm8k_train_4564": {
+      "canonical": "hoodies",
+      "money": false,
+      "pattern": "hoodies?"
+    },
+    "gsm8k_train_4669": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_5185": {
+      "canonical": "swordfish",
+      "money": false,
+      "pattern": "swordfish(?:es)?"
+    },
+    "gsm8k_train_5207": {
+      "canonical": "bills",
+      "money": false,
+      "pattern": "bills?"
+    },
+    "gsm8k_train_5729": {
+      "canonical": "flamingoes",
+      "money": false,
+      "pattern": "flamingo(?:s|es)?"
+    },
+    "gsm8k_train_6065": {
+      "canonical": "pencils",
+      "money": false,
+      "pattern": "pencils?"
+    },
+    "gsm8k_train_6501": {
+      "canonical": "pieces of clothing",
+      "money": false,
+      "pattern": "(?:pieces (?:of clothing)?|pieces?|items?(?: of clothing)?)"
+    },
+    "gsm8k_train_6518": {
+      "canonical": "pants",
+      "money": false,
+      "pattern": "pants"
+    },
+    "gsm8k_train_6539": {
+      "canonical": "cars",
+      "money": false,
+      "pattern": "cars?"
+    },
+    "gsm8k_train_7174": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_7459": {
+      "canonical": "dollars",
+      "money": true,
+      "pattern": "dollars?"
+    },
+    "gsm8k_train_819": {
+      "canonical": "tins",
+      "money": false,
+      "pattern": "tins?(?: (?:each|per) day)?"
+    },
+    "gsm8k_train_867": {
+      "canonical": "minutes",
+      "money": false,
+      "pattern": "(?:minutes?|mins?)"
+    }
+  },
+  "metadata": {
+    "eligibility_size": 1265,
+    "legacy_registry_sha256": "a35e6f6cab235f2839d02cb78281b85230929b1c8f818f7dbdebd3e2886355d5",
+    "near_duplicates_sha256": "b726ad9b6523141c29f48801edfc9d0ab432b83364cc6c2840af9d2d9be87033",
+    "panel_lock_sha256": "3717546b3074cb4dd26a80289dfbcc8c6b73fd07fe55721b116e65b0d87b68f8",
+    "parent_data_sha256": "09da46740a156e2c9cf0682e4e0d2b701baf62715296466f49cc7ee6a0bb18b4",
+    "prompt_suffix": "\n\nGive a brief solution. On the last line, put only the final numerical answer in \\boxed{...}, without units. Use just one box.",
+    "reference_free_extraction_checks": 56,
+    "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "scorer_sha256": "0b2a73237861c124bcee996686196fb990b885613f8750543cfea9ac1a073448",
+    "selection_ranks": [
+      1001,
+      1024
+    ],
+    "selection_salt": "cis6200-future-heldout-inventory-20261201-v1",
+    "selection_stream": "GSM8K-TEST-256",
+    "simulation_roster_sha256": "9011f67fd39f79e544241d7807bbc7e50459a2666f3bf099318b17e171ff19c2",
+    "source_row_counts": {
+      "test": 1319,
+      "train": 7473
+    },
+    "source_sha256": {
+      "test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    },
+    "source_urls": {
+      "test": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+      "train": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl"
+    },
+    "unit_fixture_count": 336,
+    "wrong_answer_fixture_count": 56
+  }
+}

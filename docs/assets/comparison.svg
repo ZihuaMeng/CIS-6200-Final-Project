@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 500" width="1160" height="500" role="img" aria-labelledby="heading description">
+<title id="heading">Early minus Current centered mean squared error</title>
+<desc id="description">The two synthetic estimates switch signs when the fresh sample halves. Both 7B question bootstrap intervals span zero.</desc>
+<rect width="1160" height="500" rx="18" fill="#F8FAFD"/>
+<text x="30" y="44" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#10213D">Which gradient gave the lower forecast error?</text>
+<text x="30" y="79" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#495D77">Early − Current centered MSE (pp²)</text>
+<text x="1116" y="79" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#495D77">Estimate [95% interval]</text>
+<line x1="30" y1="98" x2="1130" y2="98" stroke="#D7E0E9" stroke-width="1" stroke-linecap="round"/>
+<line x1="322" y1="150" x2="322" y2="385" stroke="#DFE6EF" stroke-width="1" stroke-linecap="round"/>
+<text x="322" y="414" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#495D77">-4</text>
+<line x1="446" y1="150" x2="446" y2="385" stroke="#DFE6EF" stroke-width="1" stroke-linecap="round"/>
+<text x="446" y="414" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#495D77">-2</text>
+<line x1="570" y1="150" x2="570" y2="385" stroke="#8193AA" stroke-width="2" stroke-linecap="round"/>
+<text x="570" y="414" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#495D77">0</text>
+<line x1="694" y1="150" x2="694" y2="385" stroke="#DFE6EF" stroke-width="1" stroke-linecap="round"/>
+<text x="694" y="414" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#495D77">+2</text>
+<line x1="818" y1="150" x2="818" y2="385" stroke="#DFE6EF" stroke-width="1" stroke-linecap="round"/>
+<text x="818" y="414" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#495D77">+4</text>
+<text x="440" y="131" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#65439E">Favors Early</text>
+<text x="702" y="131" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#006961">Favors Current</text>
+<text x="30" y="143" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#10213D">Binary network</text>
+<text x="30" y="281" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#10213D">Qwen2.5-7B</text>
+<line x1="30" y1="249" x2="1130" y2="249" stroke="#D7E0E9" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#10213D">16 Early · 16 Current</text>
+<line x1="675.6455287306587" y1="179" x2="712.4603258166503" y2="179" stroke="#006961" stroke-width="4" stroke-linecap="round"/>
+<line x1="675.6455287306587" y1="171" x2="675.6455287306587" y2="187" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<line x1="712.4603258166503" y1="171" x2="712.4603258166503" y2="187" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<circle cx="694.0529272736545" cy="179" r="8" fill="#006961" stroke="white" stroke-width="2"/>
+<text x="935" y="186" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#006961">+2.001</text>
+<text x="1116" y="186" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#10213D">[+1.704, +2.298]</text>
+<text x="30" y="231" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#10213D">16 Early · 8 Current</text>
+<line x1="327.5291568839194" y1="224" x2="387.89062106823155" y2="224" stroke="#65439E" stroke-width="4" stroke-linecap="round"/>
+<line x1="327.5291568839194" y1="216" x2="327.5291568839194" y2="232" stroke="#65439E" stroke-width="3" stroke-linecap="round"/>
+<line x1="387.89062106823155" y1="216" x2="387.89062106823155" y2="232" stroke="#65439E" stroke-width="3" stroke-linecap="round"/>
+<circle cx="357.7098889760755" cy="224" r="8" fill="#65439E" stroke="white" stroke-width="2"/>
+<text x="935" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#65439E">−3.424</text>
+<text x="1116" y="231" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#10213D">[−3.911, −2.937]</text>
+<text x="30" y="327" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#10213D">8 steps ahead</text>
+<line x1="552.044751999176" y1="320" x2="591.6322489603173" y2="320" stroke="#006961" stroke-width="4" stroke-linecap="round"/>
+<line x1="552.044751999176" y1="312" x2="552.044751999176" y2="328" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<line x1="591.6322489603173" y1="312" x2="591.6322489603173" y2="328" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<circle cx="571.9461078680738" cy="320" r="8" fill="#006961" stroke="white" stroke-width="2"/>
+<text x="935" y="327" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#006961">+0.031</text>
+<text x="1116" y="327" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#10213D">[−0.290, +0.349]</text>
+<text x="30" y="372" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#10213D">32 steps ahead</text>
+<line x1="509.13832868557324" y1="365" x2="760.9823892975647" y2="365" stroke="#006961" stroke-width="4" stroke-linecap="round"/>
+<line x1="509.13832868557324" y1="357" x2="509.13832868557324" y2="373" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<line x1="760.9823892975647" y1="357" x2="760.9823892975647" y2="373" stroke="#006961" stroke-width="3" stroke-linecap="round"/>
+<circle cx="616.0429708668473" cy="365" r="8" fill="#006961" stroke="white" stroke-width="2"/>
+<text x="935" y="372" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#006961">+0.743</text>
+<text x="1116" y="372" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#10213D">[−0.982, +3.080]</text>
+<line x1="30" y1="431" x2="1130" y2="431" stroke="#D7E0E9" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="458" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#495D77">Binary network: paired t intervals across 32 groups. Qwen: 16 answers per estimate on 24 held-out questions.</text>
+<text x="30" y="483" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#495D77">The Qwen intervals resample questions with three training runs fixed. Both include zero.</text>
+</svg>

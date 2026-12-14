@@ -1,0 +1,10 @@
+*.py text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+# Preserve byte-exact hashes across platforms.
+data/**/*.json -text
+data/*.json -text
+data/**/*.csv -text
+data/*.csv -text
+# The archived CSV exports use RFC 4180 record endings.
+*.csv whitespace=cr-at-eol

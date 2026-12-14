@@ -1,0 +1,18 @@
+# Local builds, environments and generated figures
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+build/
+outputs/
+*.zip
+*.log
+*.pt
+*.safetensors
+*.bin
+*.npz
+.env
+.env.*
+.ipynb_checkpoints/
