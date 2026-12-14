@@ -132,17 +132,8 @@ def dot(x, y, r=2.6, fc=INK, ec=INK, lw=0.75, z=4):
     ax.add_patch(Circle((x, y), r, fc=fc, ec=ec, lw=lw, zorder=z))
 
 
-def leftmarker(x, y, r=2.7):
-    ax.add_patch(
-        Polygon(
-            [(x - r, y), (x + 0.77 * r, y - 0.91 * r), (x + 0.77 * r, y + 0.91 * r)],
-            closed=True,
-            fc=ACC,
-            ec=ACC,
-            lw=0.35,
-            zorder=5,
-        )
-    )
+def square(x, y, side):
+    box(x - side / 2, y - side / 2, side, side, ACC, ACC, 0.35, 5)
 
 
 def diamond(x, y, r=3.5, c=INK):
@@ -456,7 +447,9 @@ def stability():
             dot(X(a), yy - dy, 2.36, PAPER, c, 1.0)
             dot(X(b), yy + dy, 2.36, c, c, 0.32)
             if k == 2 and j == 1:
-                text(X(b) - 5.1, yy + dy, fmt(b, 3), 8.4, False, INK, "right")
+                # The filled point nearly coincides with the zero line at print size.
+                text(X(b) - 9.3, yy + dy, "B = " + fmt(b, 3), 8.4, False, INK, "right")
+                line(X(b) - 7.55, yy + dy, X(b) - 2.48, yy + dy, INK, 0.48)
             if k == 0:
                 for n in a, b:
                     text(min(184, max(51, X(n))), yy - 7.45, fmt(n, 2), 8.6, True, c, "center")
@@ -484,7 +477,7 @@ def stability():
     # Label every item that changes the ranking at either horizon.
     # Plot all 24 drop-one comparisons in each column, retaining exact x coordinates.
     ids = sorted({i for col in data for i, v in col.items() if v < 0})
-    text(222, 21, "Item", 9.0, True, a="center")
+    text(222, 21, "Omitted", 9.0, True, a="center")
     line(207, 27, 395, 27, INK, 0.55)
     line(207, 40, 395, 40, INK, 0.38)
     line(207, 78.2, 395, 78.2, INK, 0.55)
@@ -519,20 +512,21 @@ def stability():
         assert min(yy) > 81 and max(yy) < 142
         for x, y, v in zip(xx, yy, values):
             if v < 0:
-                leftmarker(x, y, 2.53)
+                square(x, y, 3.3)
             else:
                 dot(x, y, 1.12, PAPER, INK, 0.54)
         line(shift, b, shift + 64, b, INK, 0.6)
         for value in ticks:
             line(X(value), b, X(value), b + 2.3, INK, 0.6)
             text(X(value), b + 8, format(value, "g").replace("-", "−"), 8.6, a="center")
-    text(222, 108, "All 24", 8.9, a="center")
-    text(222, 119, "gaps", 8.9, a="center")
+    text(222, 103, "Centered", 8.9, a="center")
+    text(222, 114, "MSE gap", 8.9, a="center")
+    text(222, 125, "(pp²)", 8.9, a="center")
     text(0, 164, "Early 16 − Current 16, centered MSE (pp²)", 9.22)
-    leftmarker(213, 164, 2.75)
-    text(220, 164, "Early moves ahead", 8.95)
-    dot(305, 164, 2.05, PAPER, INK, 0.8)
-    text(312, 164, "Current stays ahead", 8.95)
+    square(211, 164, 4.1)
+    text(217, 164, "Early has lower loss", 8.95)
+    dot(307, 164, 2.05, PAPER, INK, 0.8)
+    text(313, 164, "Current has lower loss", 8.95)
     save("fig3_pairs")
 
 
